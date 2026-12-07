@@ -1,11 +1,5 @@
 [
 {
-"t": 1796637808,
-"name": "TOB",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796637804/upload.zip",
-"to": "GGT03"
-},
-{
 "t": 1796637874,
 "name": "TOB",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796637870/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1796644648,
 "name": "TOB",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796644644/upload.zip",
+"to": "GGT03"
+},
+{
+"t": 1796644799,
+"name": "TOB",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796644795/upload.zip",
 "to": "GGT03"
 }
 ]
