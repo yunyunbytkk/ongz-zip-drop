@@ -1,11 +1,5 @@
 [
 {
-"t": 1796592140,
-"name": "Zero Center X 1.157",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796592136/upload.zip",
-"to": "Z18"
-},
-{
 "t": 1796592255,
 "name": "Zero Center X",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796592251/upload.zip",
@@ -178,5 +172,11 @@
 "name": "TOB",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796641335/upload.zip",
 "to": "GGT03"
+},
+{
+"t": 1796642710,
+"name": "ROZERO-BOT items_control",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796642706/upload.zip",
+"to": "all"
 }
 ]
