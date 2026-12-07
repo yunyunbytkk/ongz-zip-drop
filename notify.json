@@ -1,11 +1,5 @@
 [
 {
-"t": 1796638618,
-"name": "TOB",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796638613/upload.zip",
-"to": "GGT03"
-},
-{
 "t": 1796638686,
 "name": "TOB",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796638682/upload.zip",
@@ -178,5 +172,11 @@
 "name": "TOB",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796648176/upload.zip",
 "to": "GGT03"
+},
+{
+"t": 1796649747,
+"name": "Zero Center X 1.159",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796649742/upload.zip",
+"to": "all"
 }
 ]
