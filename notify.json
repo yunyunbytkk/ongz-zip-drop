@@ -1,11 +1,5 @@
 [
 {
-"t": 1797059723,
-"name": "ZeroCenterX 1.166",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797059718/upload.zip",
-"to": "Z01"
-},
-{
 "t": 1797064185,
 "name": "ROZERO-BOT-SELL",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797064180/upload.zip",
@@ -178,5 +172,11 @@
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797080110/upload.zip",
 "to": "Z18"
+},
+{
+"t": 1797083090,
+"name": "ROZERO-BOT",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797083086/upload.zip",
+"to": "Z03"
 }
 ]
