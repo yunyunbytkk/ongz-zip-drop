@@ -1,11 +1,5 @@
 [
 {
-"t": 1796984673,
-"name": "ROZERO-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796984669/upload.zip",
-"to": "Z18"
-},
-{
 "t": 1796984800,
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1796984796/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1797065761,
 "name": "CashSniff 1",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797065758/upload.zip",
+"to": "Z16"
+},
+{
+"t": 1797065944,
+"name": "CashSniff 2",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797065940/upload.zip",
 "to": "Z16"
 }
 ]
