@@ -1,11 +1,5 @@
 [
 {
-"t": 1797083233,
-"name": "ROZERO-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797083229/upload.zip",
-"to": "Z03"
-},
-{
 "t": 1797084188,
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797084184/upload.zip",
@@ -178,5 +172,11 @@
 "name": "ZeroCenterX 1.168",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797143992/upload.zip",
 "to": "all"
+},
+{
+"t": 1797144561,
+"name": "ProxyBridge",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797144557/upload.zip",
+"to": "GGT03"
 }
 ]
