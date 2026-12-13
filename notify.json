@@ -1,11 +1,5 @@
 [
 {
-"t": 1797084188,
-"name": "ROZERO-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797084184/upload.zip",
-"to": "Z07"
-},
-{
 "t": 1797084438,
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797084433/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1797144561,
 "name": "ProxyBridge",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797144557/upload.zip",
+"to": "GGT03"
+},
+{
+"t": 1797144628,
+"name": "ProxyBridge",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797144624/upload.zip",
 "to": "GGT03"
 }
 ]
