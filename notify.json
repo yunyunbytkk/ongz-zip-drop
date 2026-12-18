@@ -1,11 +1,5 @@
 [
 {
-"t": 1797617879,
-"name": "ROC-THAI-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797617873/upload.zip",
-"to": "GGT03"
-},
-{
 "t": 1797617887,
 "name": "GGT Center 1.78",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797617881/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1797619507,
 "name": "ROC-THAI-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797619501/upload.zip",
+"to": "GGT03"
+},
+{
+"t": 1797619631,
+"name": "ROC-THAI-BOT",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797619625/upload.zip",
 "to": "GGT03"
 }
 ]
