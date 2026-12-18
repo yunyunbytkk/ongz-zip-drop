@@ -1,11 +1,5 @@
 [
 {
-"t": 1797601657,
-"name": "ProxyBridge 0.3.6",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797601653/upload.zip",
-"to": "GGT04"
-},
-{
 "t": 1797601704,
 "name": "ROC-THAI-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797601699/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1797605467,
 "name": "ProxyBridge 0.4.1",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797605462/upload.zip",
+"to": "GGT03"
+},
+{
+"t": 1797605903,
+"name": "ROC-THAI-BOT",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797605898/upload.zip",
 "to": "GGT03"
 }
 ]
