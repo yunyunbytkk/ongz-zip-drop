@@ -1,11 +1,5 @@
 [
 {
-"t": 1797874979,
-"name": "LANDVERSE-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797874974/upload.zip",
-"to": "ROLC01"
-},
-{
 "t": 1797874985,
 "name": "ROC-THAI-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797874980/upload.zip",
@@ -178,5 +172,11 @@
 "name": "LANDVERSE-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797878641/upload.zip",
 "to": "ROLC02"
+},
+{
+"t": 1797879395,
+"name": "ROC-THAI-BOT",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1797879389/upload.zip",
+"to": "GGT03"
 }
 ]
