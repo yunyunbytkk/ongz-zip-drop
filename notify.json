@@ -1,11 +1,5 @@
 [
 {
-"t": 1798269767,
-"name": "GGT Center",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798269762/upload.zip",
-"to": "GGT03"
-},
-{
 "t": 1798269829,
 "name": "GGT Center 1.84",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798269824/upload.zip",
@@ -178,5 +172,11 @@
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798271851/upload.zip",
 "to": "Z08"
+},
+{
+"t": 1798271863,
+"name": "ROZERO-BOT",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798271857/upload.zip",
+"to": "Z10"
 }
 ]
