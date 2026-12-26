@@ -1,11 +1,5 @@
 [
 {
-"t": 1798271731,
-"name": "ROZERO-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798271727/upload.zip",
-"to": "Z08"
-},
-{
 "t": 1798271739,
 "name": "ROZERO-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798271733/upload.zip",
@@ -178,5 +172,11 @@
 "name": "SELL",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798276083/upload.zip",
 "to": "Z15"
+},
+{
+"t": 1798276403,
+"name": "ROZERO-BOT-SELL",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798276403/upload.zip",
+"to": "Z01"
 }
 ]
