@@ -1,11 +1,5 @@
 [
 {
-"t": 1798722885,
-"name": "Zero Center X",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798722885/upload.zip",
-"to": "Z13"
-},
-{
 "t": 1798723345,
 "name": "Zero Center X",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798723345/upload.zip",
@@ -177,6 +171,12 @@
 "t": 1798740934,
 "name": "ROC-THAI-X0",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798740929/upload.zip",
+"to": "FREE01"
+},
+{
+"t": 1798741087,
+"name": "ROC-THAI-X0",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798741081/upload.zip",
 "to": "FREE01"
 }
 ]
