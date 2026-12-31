@@ -1,11 +1,5 @@
 [
 {
-"t": 1798716646,
-"name": "Zero Center X",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798716646/upload.zip",
-"to": "Z06"
-},
-{
 "t": 1798716707,
 "name": "Zero Center X",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798716707/upload.zip",
@@ -178,5 +172,11 @@
 "name": "Zero Center X",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798722144/upload.zip",
 "to": "Z14"
+},
+{
+"t": 1798722206,
+"name": "Zero Center X",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798722206/upload.zip",
+"to": "Z10"
 }
 ]
