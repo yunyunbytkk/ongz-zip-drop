@@ -1,11 +1,5 @@
 [
 {
-"t": 1798735037,
-"name": "ROC-THAI-BOT",
-"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798735032/upload.zip",
-"to": "GGT01"
-},
-{
 "t": 1798735773,
 "name": "ROC-THAI-X0",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798735768/upload.zip",
@@ -178,5 +172,11 @@
 "name": "ROC-THAI-BOT",
 "url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798772721/upload.zip",
 "to": "GGT01"
+},
+{
+"t": 1798773348,
+"name": "ROC-THAI-X0",
+"url": "https://github.com/yunyunbytkk/ongz-zip-drop/releases/download/zip-1798773343/upload.zip",
+"to": "FREE01"
 }
 ]
